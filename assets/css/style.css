@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: none;
+}
+
+html,
+body {
+  line-height: 1.6;
+  font-size: 12px;
+  font-family: 'Montserrat', sans-serif;
+  color: #fff;
+}
+
+.wrapper {
+  max-width: 1000px;
+  margin: 100px auto;
+  padding: 2em 3em;
+  background: url(../img/more.PNG) no-repeat center center;
+  background-size: cover;
+}
+
+/* Контейнер форми */
+.form-account {
+  padding: 20px 25px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 0 15px rgb(3, 3, 1);
+  gap: 15px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 8px;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.post {
+  margin-bottom: 10px;
+}
+
+/* Кожна група */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Загальна обгортка для кожного рядка */
+.form-label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  flex: 1 1 auto;
+}
+
+/* Текст ліворуч */
+.form-title {
+  flex: 0 0 25%;
+  min-width: 120px;
+  font-weight: 500;
+}
+
+/* Контейнер для input/select/textarea */
+.form-inner {
+  display: flex;
+  justify-content: space-between;
+  flex: 1;
+  gap: 10px;
+  flex-wrap: nowrap;
+}
+
+.form-inner input,
+.form-inner select,
+.form-inner textarea {
+  flex: 1 1 auto;
+  min-width: 80px;
+  padding: 6px 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-family: inherit;
+}
+
+/* Контейнер для телефону */
+.phone-group {
+  flex: 1 1 auto;
+  display: flex;
+}
+
+/* Внутрішній рядок із трьома полями */
+.phone-row {
+  width: 0;
+  display: flex;
+  gap: 10px;
+  flex: 1;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+}
+.form-label {
+  min-width: 50px;
+  gap: 10px;
+}
+.form-label input {
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  font-family: inherit;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+.valid {
+  background-color: #abf1c2;
+}
+.invalid {
+  background-color: #f1beb7;
+}
+
+@media (max-width: 700px) {
+  .form-label {
+    align-items: stretch;
+  }
+
+  .form-title {
+    flex: 1 1 100%;
+    text-align: left;
+  }
+
+  .form-inner {
+    flex-wrap: wrap;
+  }
+
+  .form-inner input,
+  .form-inner select,
+  .form-inner textarea {
+    flex: 1 1 100%;
+  }
+
+  .phone-group {
+    flex: 1 1 100%;
+  }
+
+  .phone-row {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+  }
+
+  .phone-row input {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}

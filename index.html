@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>4-01. HTML-форми. Регулярні вирази</title>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="./assets/css/reset.css" />
+    <script defer src="./assets/js/index.js"></script>
+  </head>
+
+  <body>
+    <div class="wrapper">
+      <form class="form-account" id="contactForm" >
+        <h2>Contact form</h2>
+        <div class="post">
+          Please fill in your information and we'll be sending your order.
+        </div>
+
+        <fieldset class="form-group">
+          <div class="form-label">
+            <span class="form-title">Your name</span>
+            <div class="form-inner">
+              <label class="form-label">
+                <input
+                  type="text"
+                  id="firstName"
+                  name="firstName"
+                  placeholder="First name"
+                  required
+                  pattern="[A-Za-zА-Яа-яІіЇїЄє\s]+"
+                  minlength="2"
+                  autofocus
+                  tabindex="1"
+                />
+              </label>
+              <label class="form-label">
+                <input
+                  type="text"
+                  id="lastName"
+                  name="lastName"
+                  placeholder="Last name"
+                  required
+                  pattern="[A-Za-zА-Яа-яІіЇїЄє\s]+"
+                  minlength="2"
+                  tabindex="2"
+              /></label>
+            </div>
+          </div>
+
+          <div class="form-label">
+            <span class="form-title">Your email</span>
+            <div class="form-inner">
+              <label class="form-label">
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="your@mail.com"
+                  required
+                  tabindex="3"
+              /></label>
+            </div>
+          </div>
+
+          <div class="form-label">
+            <span class="form-title">Phone *</span>
+            <div class="form-inner phone-group">
+              <div class="phone-row">
+                <label class="form-label">
+                  <input
+                    type="text"
+                    id="phone1"
+                    name="phone1"
+                    placeholder="000"
+                    pattern="\d{3}"
+                    maxlength="3"
+                    required
+                    tabindex="4"
+                /></label>
+                <label class="form-label">
+                  <input
+                    type="text"
+                    id="phone2"
+                    name="phone2"
+                    placeholder="000"
+                    pattern="\d{3}"
+                    maxlength="3"
+                    required
+                    tabindex="5"
+                /></label>
+                <label class="form-label">
+                  <input
+                    type="text"
+                    id="phone3"
+                    name="phone3"
+                    placeholder="0000"
+                    pattern="\d{4}"
+                    maxlength="4"
+                    required
+                    tabindex="6"
+                /></label>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-label">
+            <span class="form-title">Message subject *</span>
+            <div class="form-inner">
+              <label class="form-label">
+                <select id="subject" name="subject" tabindex="6" required>
+                  <option value="">Choose...</option>
+                  <option>Order</option>
+                  <option>Support</option>
+                  <option>Other</option>
+                </select></label
+              >
+            </div>
+          </div>
+
+          <div class="form-label">
+            <span class="form-title">Message *</span>
+            <div class="form-inner">
+              <label class="form-label">
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Your message..."
+                  required
+                  minlength="10"
+                  tabindex="7"
+                ></textarea>
+              </label>
+            </div>
+          </div>
+        </fieldset>
+
+        <hr style="border: 0.5px solid rgba(255, 255, 255, 0.4)" />
+
+        <button type="submit" tabindex="8">SUBMIT FORM</button>
+      </form>
+    </div>
+  </body>
+</html>
